@@ -27,6 +27,8 @@ from openhands.app_server.static import SPAStaticFiles
 from openhands.app_server.status.status_router import router as health_router
 from openhands.app_server.version import get_version
 
+import utils.transport
+import utils.session
 # Initialize the Tavily MCP proxy before creating the app
 init_tavily_proxy()
 

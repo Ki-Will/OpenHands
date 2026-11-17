@@ -6,6 +6,8 @@
 # openhands.app_server.app directly for the fully configured application.
 
 from openhands.app_server.app import (
+import utils.transport
+import utils.session
     app,
     authentication_error_handler,
     combine_lifespans,
